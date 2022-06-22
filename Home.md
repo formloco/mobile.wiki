@@ -16,7 +16,7 @@ Customize and rebrand formloco as your own. For more information check out:
 https://github.com/formloco/formloco/wiki/Software-Development-Guide.
 
 ## Micro Services
-The app uses several microservices based on an area of functionality. For example, there is an API microservice, and another one for authentication, etc. For more information check out: 
+The app uses several Micro services based on an area of functionality. For example, there is an API Micro service, and another one for authentication, etc. For more information check out: 
 
 https://github.com/formloco/formloco/wiki/Micro-Services.
 
