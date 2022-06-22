@@ -8,7 +8,7 @@ If you would like to run formloco as your own check out the `Rebranding` section
 
 https://github.com/formloco/form369/wiki/SDK
 
-If you are running your own microservices, you must update the Angular production environment file, recompile using `ng build --prod` and then copy your new build to your web server.
+If you are running your own micro services, you must update the Angular production environment file, recompile using `ng build --prod` and then copy your new build to your web server.
 
 Here is the formloco environment file for reference:
 ```
