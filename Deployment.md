@@ -306,3 +306,9 @@ CREATE TABLE "public"."share" (
     PRIMARY KEY ("id")
 );
 ```
+
+# <u>Node Environment</u>
+
+Setting environment `export NODE_ENV=prod`
+
+Checking node environment `printenv`
